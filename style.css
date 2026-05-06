@@ -1,0 +1,86 @@
+/* 1. General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #8ab0b2 0%, #394957 100%); /* Midabka samada */
+}
+
+/* 2. Container-ka Weyn */
+.weather-container {
+    background: rgba(255, 255, 255, 0.2); /* Muraayad yar oo madow ah (Glassmorphism) */
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* 3. Input-ka iyo Button-ka */
+#city-input {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#search-btn {
+    width: 25%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff9f43;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover {
+    background-color: #f39c12;
+    transform: scale(1.05);
+}
+
+/* 4. Weather Info (Qaybta xogta soo baxayso) */
+.weather-info {
+    margin-top: 30px;
+    color: white;
+    animation: fadeIn 0.8s ease-in;
+}
+
+#city-name {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+#temp {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#description {
+    font-size: 1.2rem;
+    font-style: italic;
+    text-transform: capitalize;
+}
+
+/* 5. Animation yar oo fudud */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
